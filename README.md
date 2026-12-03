@@ -1,3 +1,5 @@
+> **Moved.** This is an old copy. The maintained project is [RustingStudio/RustingEngine](https://github.com/RustingStudio/RustingEngine).
+
 # RustingEngine
 
 RustingEngine is a Vulkan 3D engine focused on one problem: running very large
